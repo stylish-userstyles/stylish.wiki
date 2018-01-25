@@ -7,7 +7,7 @@ If you create your style in Chrome or Opera, you can use the "Applies to" contro
 
 ## Authoring in Firefox
 
-If you create your style in Firefox, you can use @-moz-document rules to specify to limit what site your style is active on. For example, to make your code apply only to pages on the domain "example.com", you would use the following code:
+If you create your style in Firefox, you can use @-moz-document rules to specify what domain your style is active on. For example, to make your code apply only to pages on the domain "example.com", you would use the following code:
 
 ```css
 @-moz-document domain(example.com) {
