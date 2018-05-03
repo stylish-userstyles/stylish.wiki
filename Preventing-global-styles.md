@@ -22,7 +22,7 @@ For more detailed usage of @-moz-document rules, see [Applying styles to specifi
 
 ## Firefox app styles
 
-Firefox users have the ability to have styles that apply to Firefox's own user interface: toolbars, dialogs, tabs, etc. If you intend to have your style do this, include this line at the top of your code:
+Firefox users up to version 56 have had the ability to have styles that apply to Firefox's own user interface: toolbars, dialogs, tabs, etc. If you intend to have your style do this, include this line at the top of your code:
 
 ```css
 @namespace url(http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul);
