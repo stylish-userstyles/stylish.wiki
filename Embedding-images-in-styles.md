@@ -2,4 +2,4 @@ If your styles require images, it's often useful to embed the images inside the 
 
 data URIs can be used to embed images in styles. These URIs include encoded data about the image, so are very long. To generate data URIs in Stylish for Firefox, from the edit dialog, choose Insert, Data URI, then choose the file you wish to embed. You can also use [the data URI kitchen](http://software.hixie.ch/utilities/cgi/data/data) to generate data URIs.
 
-Note that styles posted to userstyles.org are limited to 64KB, so you will quickly run out of room if you're using large images.
+Note that styles posted to userstyles.org are limited to 250 kB, so you will quickly run out of room if you're using large images.
