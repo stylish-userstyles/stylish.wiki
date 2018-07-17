@@ -1,0 +1,1 @@
+User styles manager for Firefox and other Mozilla software
