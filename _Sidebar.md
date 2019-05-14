@@ -1,1 +1,0 @@
-To Mozilla Format
