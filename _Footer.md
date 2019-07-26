@@ -1,1 +1,1 @@
-#[Stylish ![External](https://dafoster.net/assets/2018/external_link.png)](https://userstyles.org)
+## [Stylish ![External](https://dafoster.net/assets/2018/external_link.png)](https://userstyles.org)
