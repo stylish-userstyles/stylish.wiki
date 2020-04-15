@@ -24,7 +24,7 @@ background: url(https://i.ibb.co/F6F9xXf/logo-5.png);
 
   
   #logo-container .logo {
-background: url(https://image.ibb.co/fwTxLT/ourtubelogo.png) !Important;
+background: url(https://i.ibb.co/F6F9xXf/logo-5.png) !Important;
                         background-size: 105px !Important;
                         background-repeat: no-repeat !Important;
 width: 100px !Important;
