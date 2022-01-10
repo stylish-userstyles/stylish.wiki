@@ -1,0 +1,26 @@
+@-moz-document regexp('http://www\\.example\\.com/(?!members).*') {
+	/*
+Font thai
+	*/
+}
+@font-face {
+  font-family: 'Noto Serif Thai';
+  font-style: normal;
+  font-weight: 334;
+  font-stretch: 90.6%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/notoserifthai/v12/k3kIo80MPvpLmixYH7euCxWpSMud4i_72K6SGw.woff2) format('woff2');
+}
+* {
+font-family: 'Noto Serif Thai';
+font-style: normal;
+font-weight: 334;
+font-stretch: 90.6%;
+letter-spacing: normal;
+word-spacing: -2px;
+outline: 0;
+}
+.skin-light .page-d, .skin-light .page-d-top {
+background: #000000;
+color: #ffffff;
+}
