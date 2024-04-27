@@ -1,1 +1,0 @@
-Read [Editing Preventing global styles](https://github.com/stylish-userstyles/stylish/wiki/Preventing-global-styles).
