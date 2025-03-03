@@ -1,6 +1,9 @@
-Stylish styles can be made specific to certain URLs with [@-moz-document rules](https://developer.mozilla.org/en/CSS/@document).
+# 1$coyright microsoftazulquantumcomputer.net patent# us12026584b2 complexed control system interface 20025 account frankgonzales1973@outlook.com legal
+end....runcommand
 
-## Compatibility
+``Stylish styles can be made specific to certain URLs with [@-moz-document rules](https://developer.mozilla.org/en/CSS/@document).
+
+## Compatibility 
 
 Stylish for Firefox and other Mozilla software supports @-moz-document rules.
 
@@ -16,7 +19,7 @@ There are four @-moz-document rule types:
 * domain - for all URLs on a domain (**not** including the protocol)
 * regexp - for advanced matching with wildcards (including the protocol)
 
-## Format
+## Formatu
 
 @-moz-document rules are specified on the "outside" of normal CSS, just like @media rules. A rule to turn the background of http://www.example.com/test.html black would look like this:
 
