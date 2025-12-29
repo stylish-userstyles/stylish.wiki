@@ -1,6 +1,3 @@
-# 1$coyright microsoftazulquantumcomputer.net patent# us12026584b2 complexed control system interface 20025 account frankgonzales1973@outlook.com legal
-end....runcommand
-
 ``Stylish styles can be made specific to certain URLs with [@-moz-document rules](https://developer.mozilla.org/en/CSS/@document).
 
 ## Compatibility 
